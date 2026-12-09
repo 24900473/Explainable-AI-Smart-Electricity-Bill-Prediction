@@ -34,3 +34,32 @@ Explainable-AI-Smart-Electricity-Bill-Prediction/
 ├── requirements.txt            # Project dependencies
 ├── .gitignore                  # Python cache & environment ignores
 └── README.md                   # Project documentation
+
+```
+## Tariff Structure
+* **0 – 100 kWh:** ₹0.00 / kWh (Base Subsidized Slab)
+* **101 – 200 kWh:** ₹2.25 / kWh
+* **201 – 400 kWh:** ₹4.50 / kWh
+* **401 – 500 kWh:** ₹6.00 / kWh
+* **Above 500 kWh:** ₹8.00 / kWh
+* **Peak-Hour Surcharge:** +15% applied proportionally to usage between **6:00 PM – 10:00 PM**.
+
+
+## Live Demo & Screenshots
+* **Live Web App:** https://explainable-ai-smart-electricity-bill-prediction-algmvkelnh77a.streamlit.app/
+
+<img width="1912" height="1012" alt="Screenshot 2026-12-09 103536" src="https://github.com/user-attachments/assets/a523fc37-e418-4404-af7f-b67532d094a5" />
+<img width="1912" height="1031" alt="Screenshot 2026-12-09 103550" src="https://github.com/user-attachments/assets/b4c46a3c-68a4-4781-860c-10000a19a369" />
+
+
+
+## Model Performance
+| Metric | Score | Description |
+| :--- | :---: | :--- |
+| **$R^2$ Score** | `0.98+` | Variance in monthly kWh explained by appliance & weather features |
+| **RMSE** | `~11.5 kWh` | Root Mean Squared Error on unseen test households |
+| **MAE** | `~9.1 kWh` | Average monthly unit prediction error |
+
+
+
+
